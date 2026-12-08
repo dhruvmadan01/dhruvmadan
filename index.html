@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dhruv Madan · Venture Capitalist, Founder of The Future Council</title>
-<meta name="claude:search" content="Personal website for Dhruv Madan, a founder from Delhi who backs early-stage founders through The Future Council. Visitors play with an interactive particle hero that scatters under the cursor, scroll through a big statement, a factual bio and headline numbers, see how to pitch him, and open a command menu with Ctrl or Cmd K. Bold ultramarine and white, wide display type, like a venture investor or founder homepage.">
+<meta name="claude:search" content="Personal website for Dhruv Madan, a founder from Delhi who backs early-stage founders through The Future Council. Visitors see his black-and-white photo beside an interactive dot field with a particle DM monogram that scatters under the cursor, scroll through a big statement, a factual bio and headline numbers, see how to pitch him, and open a command menu with Ctrl or Cmd K. Bold ultramarine and white, wide display type, like a venture investor or founder homepage.">
 <meta name="description" content="Dhruv Madan is a Delhi-based venture capitalist and the founder of The Future Council, an incubator that backs early-stage founders. He studies engineering at the University of Delhi and data science at IIT Madras.">
 <link rel="canonical" href="https://dhruvmadan.in/">
 <meta property="og:type" content="profile">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://dhruvmadan.in/#person","name":"Dhruv Madan","url":"https://dhruvmadan.in","image":"https://dhruvmadan.in/og-image.png","email":"mailto:founder@thefuturecouncil.in","jobTitle":["Venture Capitalist","Founder, The Future Council"],"description":"Delhi-based venture capitalist; founder of The Future Council, an incubator that backs early-stage founders, and building a venture capital fund for India's earliest-stage startups.","homeLocation":{"@type":"Place","name":"Delhi, India"},"worksFor":{"@type":"Organization","name":"The Future Council","legalName":"TFC Innovations Pvt. Ltd.","url":"https://thefuturecouncil.in","founder":{"@id":"https://dhruvmadan.in/#person"}},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Faculty of Technology, University of Delhi"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Madras"}],"knowsAbout":["Venture capital","Startups","Early-stage investing","Electronics and communication engineering","Data science"],"sameAs":["https://github.com/dhruvmadan01","https://thefuturecouncil.in"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://dhruvmadan.in/#person","name":"Dhruv Madan","url":"https://dhruvmadan.in","image":"https://dhruvmadan.in/dhruv.jpg","email":"mailto:founder@thefuturecouncil.in","jobTitle":["Venture Capitalist","Founder, The Future Council"],"description":"Delhi-based venture capitalist; founder of The Future Council, an incubator that backs early-stage founders, and building a venture capital fund for India's earliest-stage startups.","homeLocation":{"@type":"Place","name":"Delhi, India"},"worksFor":{"@type":"Organization","name":"The Future Council","legalName":"TFC Innovations Pvt. Ltd.","url":"https://thefuturecouncil.in","founder":{"@id":"https://dhruvmadan.in/#person"}},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Faculty of Technology, University of Delhi"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Madras"}],"knowsAbout":["Venture capital","Startups","Early-stage investing","Electronics and communication engineering","Data science"],"sameAs":["https://github.com/dhruvmadan01","https://thefuturecouncil.in"]}
 </script>
 <meta property="og:title" content="Dhruv Madan">
 <meta property="og:description" content="I back the founders who build what's next.">
@@ -35,7 +35,7 @@
 :root{color-scheme:light dark;--u:#1a22ff;--bg:light-dark(#f4f3ef,#06071a);--ink:light-dark(#0b0c1f,#eef0ff);--mute:light-dark(#5a5d78,#8f93bd);--line:light-dark(#0b0c1f1f,#ffffff1c);--card:light-dark(#fff,#0e1030)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 .d{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:850;letter-spacing:-.03em;line-height:.92;margin:0;text-wrap:balance}
@@ -47,7 +47,9 @@ a{color:inherit;text-decoration:none}
 <body>
 
 <style>
-.nav{position:fixed;inset:0 0 auto;z-index:20;padding:16px 0;mix-blend-mode:difference;color:#fff}
+.nav{position:fixed;inset:0 0 auto;z-index:20;padding:16px 0;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.nav.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav.solid .k{color:var(--ink);border-color:var(--line)}.nav.solid .k kbd{background:var(--line)}
 .nav .w{display:flex;align-items:center;gap:16px}
 .nav .me{font:800 17px Archivo,sans-serif;font-stretch:115%;letter-spacing:-.02em}
 .nav nav{margin-left:auto;display:flex;gap:6px;align-items:center}
@@ -66,8 +68,12 @@ a{color:inherit;text-decoration:none}
 <style>
 .hero{position:relative;min-height:100svh;background:var(--u);color:#fff;overflow:hidden;display:flex;align-items:flex-end}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
-.hero .w{position:relative;width:100%;padding-top:120px;padding-bottom:clamp(28px,5vw,56px);pointer-events:none}
-.hero h1{font-size:clamp(46px,9.4vw,152px)}
+.hero .w{position:relative;width:100%;padding-top:120px;padding-bottom:clamp(28px,5vw,56px);pointer-events:none;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,4vw,64px);align-items:end}
+.hph{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:72svh;justify-self:end;width:100%;max-width:440px;background:#0b0c1f;box-shadow:0 40px 80px -30px #0009,0 0 0 1px #ffffff26;pointer-events:auto}
+.hph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.hph:hover img{transform:scale(1.04)}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr;padding-top:96px}.hph{justify-self:start;max-width:420px;max-height:none}}
+.hero h1{font-size:clamp(44px,7.4vw,128px)}
 .hero h1 em{font-style:normal;font-stretch:62%;font-weight:400;letter-spacing:-.01em}
 .hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:28px}
 .hero p{margin:0;max-width:30em;font-size:clamp(17px,1.5vw,20px);color:#dfe1ff}
@@ -78,11 +84,14 @@ a{color:inherit;text-decoration:none}
 <section class="hero" id="top">
   <canvas id="cv" aria-hidden="true"></canvas>
   <div class="w">
+    <div>
     <h1 class="d">I back the founders <em>who build</em> what's next.</h1>
     <div class="row">
       <p>Dhruv Madan. Delhi. Founder of The Future Council, an incubator backing India's earliest-stage founders.</p>
       <span class="hint"><i></i>Move your cursor through the dots</span>
     </div>
+    </div>
+    <figure class="hph"><img src="dhruv.jpg" alt="Dhruv Madan leaning back in a chair in a glass-walled office, smiling" width="960" height="1200" fetchpriority="high"></figure>
   </div>
 </section>
 
@@ -214,23 +223,39 @@ addEventListener('scroll',reveal,{passive:true});reveal();
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)sp.forEach(s=>s.classList.add('on'));
 
 /* particle hero */
-const cv=$('cv'),cx=cv.getContext('2d');let P=[],W=0,H=0,dpr=1,mx=-9e3,my=-9e3;
+const cv=$('cv'),cx=cv.getContext('2d');let P=[],W=0,H=0,dpr=1,mx=-9e3,my=-9e3,last=0;
 const build=()=>{dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
- const o=document.createElement('canvas'),ox=o.getContext('2d');o.width=W;o.height=H;
- const small=W<700,fs=small?W*.62:Math.min(H*.62,W*.42);
- ox.fillStyle='#fff';ox.font=`900 ${fs}px Archivo, Arial Black, sans-serif`;ox.textAlign='center';ox.textBaseline='middle';
- ox.fillText('DM',small?W/2:W*.7,small?H*.33:H*.42);
- const gap=small?7:9,d=ox.getImageData(0,0,W,H).data;P=[];
- for(let y=0;y<H;y+=gap)for(let x=0;x<W;x+=gap){const on=d[(y*W+x)*4+3]>128;if(on||Math.random()<.035)P.push({x:Math.random()*W,y:Math.random()*H,hx:x,hy:y,vx:0,vy:0,on})}};
-const R=110;
-const tick=()=>{cx.clearRect(0,0,W,H);for(const p of P){const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;if(d2<R*R){const d=Math.sqrt(d2)||1,f=(R-d)/R*6;p.vx+=dx/d*f;p.vy+=dy/d*f}
- p.vx+=(p.hx-p.x)*.045;p.vy+=(p.hy-p.y)*.045;p.vx*=.82;p.vy*=.82;p.x+=p.vx;p.y+=p.vy;
- cx.fillStyle=p.on?'#ffffff':'#ffffff40';cx.fillRect(p.x-1.3,p.y-1.3,p.on?2.6:2,p.on?2.6:2)}
+ P=[];const small=W<820;
+ // the DM monogram, in the open space above the headline (desktop only)
+ let mask=null;
+ if(!small){const o=document.createElement('canvas'),ox=o.getContext('2d');o.width=W;o.height=H;
+  const head=document.querySelector('.hero h1').getBoundingClientRect().top-cv.getBoundingClientRect().top;
+  const room=Math.max(0,head-90),fs=Math.min(room*1.15,W*.2);
+  if(fs>90){ox.fillStyle='#fff';ox.font=`900 ${fs}px Archivo, "Arial Black", sans-serif`;ox.fontStretch='expanded';ox.textBaseline='alphabetic';
+   const bx=document.querySelector('.hero h1').getBoundingClientRect().left;ox.fillText('DM',bx,90+room*.5+fs*.36);
+   mask=ox.getImageData(0,0,W,H).data;
+   for(let y=0;y<H;y+=7)for(let x=0;x<W;x+=7){if(mask[(y*W+x)*4+3]>128)P.push({x:Math.random()*W,y:Math.random()*H,hx:x,hy:y,vx:0,vy:0,on:2})}}}
+ // ambient dot field
+ const gap=small?20:24;
+ for(let y=gap/2;y<H;y+=gap)for(let x=gap/2;x<W;x+=gap){if(mask&&mask[((y|0)*W+(x|0))*4+3]>40)continue;P.push({x,y,hx:x,hy:y,vx:0,vy:0,on:Math.random()<.06?1:0})}};
+const R=120;
+const tick=(t)=>{cx.clearRect(0,0,W,H);
+ const k=Math.max(0,1-(performance.now()-last)/900); // cursor influence fades when it stops moving
+ for(const p of P){const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;if(k>0&&d2<R*R){const d=Math.sqrt(d2)||1,f=(R-d)/R*5*k;p.vx+=dx/d*f;p.vy+=dy/d*f}
+  p.vx+=(p.hx-p.x)*.05;p.vy+=(p.hy-p.y)*.05;p.vx*=.82;p.vy*=.82;p.x+=p.vx;p.y+=p.vy;
+  const sp=Math.min(1,Math.hypot(p.x-p.hx,p.y-p.hy)/30);
+  if(p.on===2){cx.fillStyle='#fff';cx.fillRect(p.x-1.3,p.y-1.3,2.6,2.6)}
+  else{cx.fillStyle=p.on||sp>.15?`rgba(255,255,255,${.45+sp*.55})`:'rgba(255,255,255,.22)';const z=1.6+sp*1.6;cx.fillRect(p.x-z/2,p.y-z/2,z,z)}}
  requestAnimationFrame(tick)};
-const ptr=e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top};
-cv.addEventListener('pointermove',ptr);cv.addEventListener('pointerdown',ptr);cv.addEventListener('pointerleave',()=>{mx=my=-9e3});
-const ro=new ResizeObserver(()=>{if(Math.abs(cv.clientWidth-W)>2||Math.abs(cv.clientHeight-H)>60)build()});ro.observe(cv);
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{build();if(matchMedia('(prefers-reduced-motion: reduce)').matches){P.forEach(p=>{p.x=p.hx;p.y=p.hy})}requestAnimationFrame(tick)});
+const ptr=e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;last=performance.now()};
+const hero=$('top');
+hero.addEventListener('pointermove',ptr,{passive:true});hero.addEventListener('pointerdown',ptr,{passive:true});
+const off=()=>{mx=my=-9e3};hero.addEventListener('pointerleave',off);hero.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')off()});hero.addEventListener('pointercancel',off);
+let rw=0;const ro=new ResizeObserver(()=>{if(Math.abs(cv.clientWidth-rw)>2){rw=cv.clientWidth;build()}});
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{rw=cv.clientWidth;build();ro.observe(cv);if(matchMedia('(prefers-reduced-motion: reduce)').matches){P.forEach(p=>{p.x=p.hx;p.y=p.hy})}requestAnimationFrame(tick)});
+
+/* nav state */
+const nav=document.querySelector('.nav');const hio=new IntersectionObserver(([e])=>nav.classList.toggle('solid',!e.isIntersecting),{rootMargin:'-70px 0px 0px 0px'});hio.observe(document.getElementById('top'));
 
 /* command menu */
 const cmds=[
