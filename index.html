@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dhruv Madan · Venture Capitalist, Founder of The Future Council</title>
-<meta name="claude:search" content="Personal website for Dhruv Madan, a founder from Delhi who backs early-stage founders through The Future Council. Visitors see his black-and-white photo beside an interactive dot field with a particle DM monogram that scatters under the cursor, scroll through a big statement, a factual bio and headline numbers, see how to pitch him, and open a command menu with Ctrl or Cmd K. Bold ultramarine and white, wide display type, like a venture investor or founder homepage.">
+<meta name="claude:search" content="Personal website for Dhruv Madan, a founder from Delhi who backs early-stage founders through The Future Council. Visitors see his black-and-white photo beside an interactive dot field with a particle DM monogram that scatters under the cursor, scroll through a big statement, a factual bio and headline numbers, are pointed to apply to The Future Council, and open a command menu with Ctrl or Cmd K. Bold ultramarine and white, wide display type, like a venture investor or founder homepage.">
 <meta name="description" content="Dhruv Madan is a Delhi-based venture capitalist and the founder of The Future Council, an incubator that backs early-stage founders. He studies engineering at the University of Delhi and data science at IIT Madras.">
 <link rel="canonical" href="https://dhruvmadan.in/">
 <meta property="og:type" content="profile">
@@ -77,6 +77,8 @@ a{color:inherit;text-decoration:none}
 .hero h1 em{font-style:normal;font-stretch:62%;font-weight:400;letter-spacing:-.01em}
 .hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:28px}
 .hero p{margin:0;max-width:30em;font-size:clamp(17px,1.5vw,20px);color:#dfe1ff}
+.hcta{margin-top:28px;pointer-events:auto}
+.hcta .cta{min-height:52px;font-size:17px;padding:0 24px}
 .hint{font-size:14px;color:#c3c6ff;display:flex;gap:8px;align-items:center}
 .hint i{width:8px;height:8px;border-radius:50%;background:#fff;animation:bl 1.6s infinite}
 @keyframes bl{50%{opacity:.2}}
@@ -89,6 +91,8 @@ a{color:inherit;text-decoration:none}
     <div class="row">
       <p>Dhruv Madan. Delhi. Founder of The Future Council, an incubator backing India's earliest-stage founders.</p>
       <span class="hint"><i></i>Move your cursor through the dots</span>
+    </div>
+    <div class="hcta"><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform" target="_blank" rel="noopener">Apply to The Future Council <span aria-hidden="true">→</span></a>
     </div>
     </div>
     <figure class="hph"><img src="dhruv.jpg" alt="Dhruv Madan leaning back in a chair in a glass-walled office, smiling" width="960" height="1200" fetchpriority="high"></figure>
@@ -137,7 +141,8 @@ a{color:inherit;text-decoration:none}
       <dt>Role</dt><dd>Venture capitalist · Founder, <a href="https://thefuturecouncil.in" target="_blank" rel="noopener">The Future Council</a></dd>
       <dt>Based in</dt><dd>Delhi, India</dd>
       <dt>Focus</dt><dd>Venture capital, pre-seed and seed</dd>
-      <dt>Contact</dt><dd><a href="mailto:founder@thefuturecouncil.in">founder@thefuturecouncil.in</a></dd>
+      <dt>Founders</dt><dd><a href="https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform" target="_blank" rel="noopener">Apply to The Future Council</a></dd>
+      <dt>Press</dt><dd><a href="mailto:founder@thefuturecouncil.in">founder@thefuturecouncil.in</a></dd>
     </dl>
   </div>
 </div></section>
@@ -165,16 +170,27 @@ a{color:inherit;text-decoration:none}
 .em{font:700 clamp(20px,2.6vw,34px) Archivo,sans-serif;font-stretch:110%;letter-spacing:-.02em;border-bottom:2px solid #fff;padding-bottom:4px;overflow-wrap:anywhere}
 .pill{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid #ffffff70;font-weight:600;font-size:15.5px;background:none;color:#fff;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
 .pill:hover,.pill:focus-visible{background:#fff;color:var(--u);outline:none}
+.hig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:90px}
+.hig .row{margin-bottom:0!important}
+.cta{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 28px;border-radius:999px;background:#fff;color:var(--u);font:800 clamp(17px,1.6vw,20px) Archivo,sans-serif;font-stretch:110%;letter-spacing:-.01em;transition:transform .2s,box-shadow .2s;box-shadow:0 14px 30px -12px #0008}
+.cta span{transition:transform .2s}.cta:hover{transform:translateY(-2px)}.cta:hover span{transform:translateX(4px)}
+.cta:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.hph2{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#0b0c1f;box-shadow:0 40px 80px -30px #0009,0 0 0 1px #ffffff26;transform:rotate(2deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hph2:hover{transform:rotate(0) scale(1.02)}
+.hph2 img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){.hig{grid-template-columns:1fr}.hph2{max-width:320px;transform:none}}
 .fo{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #ffffff40;padding-top:22px;font-size:14px;color:#c3c6ff}
 </style>
 <footer class="hi" id="say-hi"><div class="w">
+  <div class="hig"><div>
   <h2 class="d">Pitch me.</h2>
-  <p style="margin:28px 0 0;max-width:34em;font-size:clamp(17px,1.6vw,20px);color:#dfe1ff">Building something early? Send me what you're making, who's building it and why now. I read everything.</p>
+  <p style="margin:28px 0 0;max-width:34em;font-size:clamp(17px,1.6vw,20px);color:#dfe1ff">Building something early? Skip the cold email. Apply to The Future Council: it's the one way to get your startup in front of me and our network of angel investors and family offices.</p>
   <div class="row" style="margin-top:30px">
-    <a class="em" href="mailto:founder@thefuturecouncil.in">founder@thefuturecouncil.in</a>
-    <button class="pill" id="cp" type="button">Copy email</button>
-    <a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform" target="_blank" rel="noopener">Apply to TFC ↗</a>
-    <a class="pill" href="https://thefuturecouncil.in" target="_blank" rel="noopener">The Future Council ↗</a>
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform" target="_blank" rel="noopener">Apply to The Future Council <span aria-hidden="true">→</span></a>
+    <a class="pill" href="https://thefuturecouncil.in" target="_blank" rel="noopener">How TFC works ↗</a>
+  </div>
+  </div>
+  <figure class="hph2"><img src="dhruv-2.jpg" alt="Dhruv Madan smiling on a rooftop terrace in front of an office building" width="800" height="1000" loading="lazy"></figure>
   </div>
   <div class="fo"><span>© <span id="yr">2026</span> Dhruv Madan · Delhi</span><span>Designed and coded by me. Press ⌘K.</span></div>
 </div></footer>
@@ -205,7 +221,7 @@ const $=id=>document.getElementById(id);
 const toast=t=>{const e=$('tt');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)};
 const copyMail=async()=>{try{await navigator.clipboard.writeText('founder@thefuturecouncil.in');toast('Email copied')}catch(e){toast('founder@thefuturecouncil.in')}};
 $('yr').textContent=new Date().getFullYear();
-$('cp').addEventListener('click',copyMail);
+
 if(!/Mac|iPhone|iPad/.test(navigator.platform))$('kk').textContent='Ctrl K';
 
 /* marquee */
@@ -259,8 +275,8 @@ const nav=document.querySelector('.nav');const hio=new IntersectionObserver(([e]
 
 /* command menu */
 const cmds=[
- ['About Dhruv','Section',()=>location.hash='#bio'],['Apply to TFC','Link',()=>open('https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform','_blank')],['Pitch me','Section',()=>location.hash='#say-hi'],
- ['Copy email','Action',copyMail],['Open The Future Council','Link',()=>open('https://thefuturecouncil.in','_blank')],
+ ['About Dhruv','Section',()=>location.hash='#bio'],['Apply to The Future Council','Link',()=>open('https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform','_blank')],['Pitch me','Section',()=>location.hash='#say-hi'],
+ ['Open The Future Council','Link',()=>open('https://thefuturecouncil.in','_blank')],
  ['Open GitHub','Link',()=>open('https://github.com/dhruvmadan01','_blank')],
  ['Back to top','Section',()=>scrollTo({top:0})]];
 let sel=0,vis=cmds;
