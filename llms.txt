@@ -1,0 +1,14 @@
+# Dhruv Madan
+
+> Dhruv Madan is a Delhi-based venture capitalist and the founder of The Future Council, a Delhi-based incubator that backs early-stage founders with access to angel investors and family offices, government grants and mentorship.
+
+- Role: Venture capitalist; Founder, The Future Council (TFC Innovations Pvt. Ltd.), co-founded with Aryaveer Chauhan
+- Based in: Delhi, India
+- Education: B.Tech. in Electronics and Communication Engineering, Faculty of Technology, University of Delhi; BS in Management and Data Science, IIT Madras
+- Focus: venture capital, pre-seed and seed; building a venture capital fund for India's earliest-stage startups
+- Contact: founder@thefuturecouncil.in
+
+## Links
+- [Personal website](https://dhruvmadan.in)
+- [The Future Council](https://thefuturecouncil.in)
+- [GitHub](https://github.com/dhruvmadan01)
