@@ -10,7 +10,7 @@
 <meta property="og:type" content="profile">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","@id":"https://dhruvmadan.in/#person","name":"Dhruv Madan","url":"https://dhruvmadan.in","image":"https://dhruvmadan.in/dhruv.jpg","email":"mailto:founder@thefuturecouncil.in","jobTitle":["Venture Capitalist","Founder, The Future Council"],"description":"Delhi-based venture capitalist; founder of The Future Council, an incubator that backs early-stage founders, and building a venture capital fund for India's earliest-stage startups.","homeLocation":{"@type":"Place","name":"Delhi, India"},"worksFor":{"@type":"Organization","name":"The Future Council","legalName":"TFC Innovations Pvt. Ltd.","url":"https://thefuturecouncil.in","founder":{"@id":"https://dhruvmadan.in/#person"}},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Faculty of Technology, University of Delhi"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Madras"}],"knowsAbout":["Venture capital","Startups","Early-stage investing","Electronics and communication engineering","Data science"],"sameAs":["https://github.com/dhruvmadan01","https://thefuturecouncil.in"]}
+{"@context":"https://schema.org","@type":"Person","@id":"https://dhruvmadan.in/#person","name":"Dhruv Madan","url":"https://dhruvmadan.in","image":"https://dhruvmadan.in/dhruv.jpg","email":"mailto:founder@thefuturecouncil.in","jobTitle":["Venture Capitalist","Founder, The Future Council"],"description":"Delhi-based venture capitalist; founder of The Future Council, an incubator that backs early-stage founders, and building a venture capital fund for India's earliest-stage startups.","homeLocation":{"@type":"Place","name":"Delhi, India"},"worksFor":{"@type":"Organization","name":"The Future Council","legalName":"TFC Innovations Pvt. Ltd.","url":"https://thefuturecouncil.in","founder":{"@id":"https://dhruvmadan.in/#person"}},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Faculty of Technology, University of Delhi"},{"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Madras"}],"knowsAbout":["Venture capital","Startups","Early-stage investing","Electronics and communication engineering","Data science"],"sameAs":["https://thefuturecouncil.in"]}
 </script>
 <meta property="og:title" content="Dhruv Madan">
 <meta property="og:description" content="I back the founders who build what's next.">
@@ -277,7 +277,7 @@ const nav=document.querySelector('.nav');const hio=new IntersectionObserver(([e]
 const cmds=[
  ['About Dhruv','Section',()=>location.hash='#bio'],['Apply to The Future Council','Link',()=>open('https://docs.google.com/forms/d/e/1FAIpQLScTMu4LRhbzbGPtL2Mvic0ncbOU3xBwWp9x9hvsY9U8YqgIug/viewform','_blank')],['Pitch me','Section',()=>location.hash='#say-hi'],
  ['Open The Future Council','Link',()=>open('https://thefuturecouncil.in','_blank')],
- ['Open GitHub','Link',()=>open('https://github.com/dhruvmadan01','_blank')],
+ 
  ['Back to top','Section',()=>scrollTo({top:0})]];
 let sel=0,vis=cmds;
 const draw=()=>{const q=$('q').value.toLowerCase();vis=cmds.filter(c=>c[0].toLowerCase().includes(q));sel=Math.min(sel,Math.max(0,vis.length-1));
